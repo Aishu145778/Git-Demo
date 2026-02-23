@@ -1,2 +1,3 @@
 # Git-Demo
-This is a Git
+This is a Git.
+We are at GitHub.
